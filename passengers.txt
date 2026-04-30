@@ -1,0 +1,10 @@
+101,Sudesh,sudesh@gmail.com,nepal,50
+102,Rohan,rohan@gmail.com,Melbourne,0
+103,Angel,angel@gmail.com,Brisbane,0
+104,Ashim,ashim@gmail.com,Perth,0
+105,Ripson,ripson@gmail.com,Adelaide,0
+106,sasuke,sasuke@gmail.com,japan,0
+107,Monkeyd.luffy,luffy@gmail.com,Eastblue,0
+108,Cooksanji,sanji@gmail.com,Germakingdom,0
+110,Namisan,nami@gmail.com,oykotkingdom,0
+111,sam,sam@gmail.com,korea,0
